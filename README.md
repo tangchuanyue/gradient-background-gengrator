@@ -5,6 +5,17 @@ A powerful Next.js application for creating stunning SVG gradient backgrounds wi
 ## Features
 
 - **Real-time Preview**: See your gradient backgrounds update instantly as you modify colors
+- **Color Wheel Picker**: Select two colors simultaneously on an interactive color wheel
+- **Dual Selection Modes**:
+  - **Free Mode**: Choose any two colors freely on the color wheel
+  - **AI Recommendation Mode**: Select a base color and get 6 professionally recommended color combinations
+- **Smart Color Recommendations**:
+  - Complementary colors (high contrast)
+  - Analogous colors (harmonious neighbors)
+  - Triadic colors (balanced three-color)
+  - Split complementary (softer contrast)
+  - Monochromatic (same hue, varying lightness)
+  - Double complementary (rich four-color)
 - **Custom Color Palettes**: Add up to 8 colors to create unique gradients
 - **Preset Templates**: Choose from professionally designed color combinations
 - **API Integration**: Generate gradients programmatically via REST API
@@ -21,12 +32,25 @@ Run the Next.js development server:
 
 ```bash
 npm run dev
-# or similar package manager command
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+
+## Testing
+
+Run the color utility tests to verify functionality:
+
+```bash
+npm run test
+```
+
+This will test:
+- HEX ↔ RGB ↔ HSL color conversions
+- Color recommendation algorithms
+- Complementary, analogous, triadic, and other color schemes
+- Validation and normalization functions
 
 ## Preview
 
@@ -34,7 +58,6 @@ Preview the application locally on the Cloudflare runtime:
 
 ```bash
 npm run preview
-# or similar package manager command
 ```
 
 ## Deploy
@@ -43,7 +66,6 @@ Deploy the application to Cloudflare:
 
 ```bash
 npm run deploy
-# or similar package manager command
 ```
 
 ## Custom Domain
